@@ -1,2 +1,1 @@
-(./images/color_logo.png)
-
+(https://raw.githubusercontent.com/wiki/Envivo-Software/Envivo.Sandbox/images/color_logo.png)

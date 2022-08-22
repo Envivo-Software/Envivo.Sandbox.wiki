@@ -1,1 +1,2 @@
-Welcome to the Envivo.Sandbox wiki!
+(/images/color_logo.png)
+

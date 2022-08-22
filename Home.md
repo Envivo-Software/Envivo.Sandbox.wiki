@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/wiki/Envivo-Software/Envivo.Sandbox/images/color_logo.png)
+![](./images/color_logo.png)

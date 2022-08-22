@@ -1,2 +1,2 @@
-(/images/color_logo.png)
+(./images/color_logo.png)
 
